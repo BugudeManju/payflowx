@@ -22,7 +22,7 @@ const LoginPage = () => {
     e.preventDefault();
     const data = await login(email, password);
     auth.login(data.token);
-    navigate("/");
+    navigate("/payments");
   };
 
   return (

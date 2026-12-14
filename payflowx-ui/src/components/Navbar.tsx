@@ -27,9 +27,14 @@ const Navbar = () => {
             Home
           </NavLink>
           {auth.token && (
-            <NavLink to="/profile" className={linkClass}>
-              Profile
-            </NavLink>
+            <>
+              <NavLink to="/payments" className={linkClass}>
+                Payments
+              </NavLink>
+              <NavLink to="/profile" className={linkClass}>
+                Profile
+              </NavLink>
+            </>
           )}
           <NavLink to="/about" className={linkClass}>
             About

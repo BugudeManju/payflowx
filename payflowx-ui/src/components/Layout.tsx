@@ -6,7 +6,7 @@ const Layout = () => {
   return (
     <div className="min-h-screen bg-slate-50">
       <Navbar />
-      <main className="mx-auto max-w-8xl p-6">
+      <main className="mx-auto max-w-7xl p-6">
         <Outlet />
       </main>
     </div>
