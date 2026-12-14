@@ -35,6 +35,8 @@ public class PaymentController {
         return paymentService.getPayments();
     }
 
+
+    //delete all payments
     @DeleteMapping
     private Boolean deleteAllPayments(){
         return paymentService.deleteAllPayments();
